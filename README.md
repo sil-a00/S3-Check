@@ -1,6 +1,17 @@
-# S3 Upload Check
+# S3 Check
 
-Bir analiz ekibi incoming/ klasöründe yalnızca boş olmayan, en fazla 5 MiB boyutunda CSV veya JSON dosyaları bekliyor. Bu Node.js fonksiyonu S3 yükleme bildirimlerini sınıflandırır. AWS SAM şablonu bir S3 bucket ve Lambda işlevi tanımlar.
+**Amazon S3 yükleme bildirimlerini dosya boyutu ve uzantısına göre sınıflandıran Node.js uygulaması.** AWS Lambda için bir işlev, AWS SAM şablonu ve yerel politika karşılaştırma aracı içerir.
+
+[Lambda işlevi](src/index.js) · [SAM şablonu](template.yaml) · [Örnek rapor](example-report.json) · [12 test](check.test.js)
+
+## Örnek senaryo
+
+`incoming/` klasörüne gelen beş dosyadan hangileri kabul edilir? Aynı [olay kümesinde](sample.json) yalnızca boyut sınırını değiştirerek iki kuralı karşılaştırabilirsin.
+
+| Sınır | Kabul | Fazla büyük | Boş | Desteklenmeyen uzantı |
+| --- | ---: | ---: | ---: | ---: |
+| 5 MiB | 2 | 1 | 1 | 1 |
+| 6 MiB | 3 | 0 | 1 | 1 |
 
 ## Yerel demo
 
