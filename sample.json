@@ -1,0 +1,69 @@
+{
+  "Records": [
+    {
+      "eventSource": "aws:s3",
+      "eventName": "ObjectCreated:Put",
+      "s3": {
+        "bucket": {
+          "name": "demo"
+        },
+        "object": {
+          "key": "incoming/orders+today.csv",
+          "size": 2500
+        }
+      }
+    },
+    {
+      "eventSource": "aws:s3",
+      "eventName": "ObjectCreated:Put",
+      "s3": {
+        "bucket": {
+          "name": "demo"
+        },
+        "object": {
+          "key": "incoming/users.JSON",
+          "size": 7200
+        }
+      }
+    },
+    {
+      "eventSource": "aws:s3",
+      "eventName": "ObjectCreated:Put",
+      "s3": {
+        "bucket": {
+          "name": "demo"
+        },
+        "object": {
+          "key": "incoming/blank.csv",
+          "size": 0
+        }
+      }
+    },
+    {
+      "eventSource": "aws:s3",
+      "eventName": "ObjectCreated:Put",
+      "s3": {
+        "bucket": {
+          "name": "demo"
+        },
+        "object": {
+          "key": "incoming/report.pdf",
+          "size": 412
+        }
+      }
+    },
+    {
+      "eventSource": "aws:s3",
+      "eventName": "ObjectCreated:Put",
+      "s3": {
+        "bucket": {
+          "name": "demo"
+        },
+        "object": {
+          "key": "incoming/big.json",
+          "size": 6000000
+        }
+      }
+    }
+  ]
+}

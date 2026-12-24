@@ -1,0 +1,28 @@
+{
+  "baselineBytes": 5242880,
+  "proposedBytes": 6291456,
+  "baseline": {
+    "accepted": 2,
+    "empty": 1,
+    "oversize": 1,
+    "unsupported": 1,
+    "invalid": 0,
+    "ignored": 0
+  },
+  "proposed": {
+    "accepted": 3,
+    "empty": 1,
+    "oversize": 0,
+    "unsupported": 1,
+    "invalid": 0,
+    "ignored": 0
+  },
+  "changes": [
+    {
+      "record": 5,
+      "bytes": 6000000,
+      "before": "oversize",
+      "after": "accepted"
+    }
+  ]
+}
